@@ -4,6 +4,9 @@
 
 > 本仓库只包含通用版本，不包含任何真实学生姓名。README 和商品图中的名单均为虚构演示数据。
 
+- 在线使用：<https://yellow-0525.github.io/classroom-seating-chart/>
+- GitHub 仓库：<https://github.com/Yellow-0525/classroom-seating-chart>
+
 ![座位表预览](preview.png)
 
 ## 功能
@@ -35,7 +38,7 @@
 3. Source 选择 **Deploy from a branch**，分支选 `main`，目录选 `/ (root)`。
 4. 保存后访问：
 
-   `https://<你的 GitHub 用户名>.github.io/<仓库名>/`
+   `https://yellow-0525.github.io/classroom-seating-chart/`
 
 `.nojekyll` 已包含，GitHub Pages 会直接按静态文件发布。
 
